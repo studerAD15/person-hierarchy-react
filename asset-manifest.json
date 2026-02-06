@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/full-stack-react/static/css/main.ec5b55fe.css",
-    "main.js": "/full-stack-react/static/js/main.dab2f102.js",
-    "static/js/453.c5c6b1ba.chunk.js": "/full-stack-react/static/js/453.c5c6b1ba.chunk.js",
-    "index.html": "/full-stack-react/index.html",
-    "main.ec5b55fe.css.map": "/full-stack-react/static/css/main.ec5b55fe.css.map",
-    "main.dab2f102.js.map": "/full-stack-react/static/js/main.dab2f102.js.map",
-    "453.c5c6b1ba.chunk.js.map": "/full-stack-react/static/js/453.c5c6b1ba.chunk.js.map"
+    "main.css": "/person-hierarchy-react/static/css/main.ec5b55fe.css",
+    "main.js": "/person-hierarchy-react/static/js/main.9d2ded98.js",
+    "static/js/453.c5c6b1ba.chunk.js": "/person-hierarchy-react/static/js/453.c5c6b1ba.chunk.js",
+    "index.html": "/person-hierarchy-react/index.html",
+    "main.ec5b55fe.css.map": "/person-hierarchy-react/static/css/main.ec5b55fe.css.map",
+    "main.9d2ded98.js.map": "/person-hierarchy-react/static/js/main.9d2ded98.js.map",
+    "453.c5c6b1ba.chunk.js.map": "/person-hierarchy-react/static/js/453.c5c6b1ba.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.ec5b55fe.css",
-    "static/js/main.dab2f102.js"
+    "static/js/main.9d2ded98.js"
   ]
 }
